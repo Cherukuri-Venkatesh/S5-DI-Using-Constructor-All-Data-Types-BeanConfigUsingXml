@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+        https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    
+    <bean id="c1" class="com.klu.Course">
+        <constructor-arg value="Java Full Stack"/>
+        <constructor-arg value="6"/>
+    </bean>
+
+    <bean id="student" class="com.klu.Student">
+
+        <!-- 1. Non-Primitive Object -->
+        <constructor-arg ref="c1"/>
+
+        <!-- 2. Primitive Data -->
+        <constructor-arg value="101"/>
+        <constructor-arg value="Ramesh"/>
+        <constructor-arg value="Male"/>
+        <constructor-arg value="8.75"/>
+
+        <!-- 3. Wrapper Classes -->
+        <constructor-arg value="21"/>
+        <constructor-arg value="86.5"/>
+
+        <!-- 4. Array -->
+        <constructor-arg>
+            <list>
+                <value>Maths</value>
+                <value>Java</value>
+                <value>Spring</value>
+            </list>
+        </constructor-arg>
+
+        <!-- 5. List -->
+        <constructor-arg>
+            <list>
+                <value>Suresh</value>
+                <value>Mahesh</value>
+                <value>Naresh</value>
+            </list>
+        </constructor-arg>
+
+        <!-- 6. Set -->
+        <constructor-arg>
+            <set>
+                <value>Prabhas</value>
+                <value>Mahesh Babu</value>
+                <value>Allu Arjun</value>
+            </set>
+        </constructor-arg>
+
+        <!-- 7. Map -->
+        <constructor-arg>
+            <map>
+                <entry key="SEM1" value="85"/>
+                <entry key="SEM2" value="88"/>
+                <entry key="SEM3" value="90"/>
+            </map>
+        </constructor-arg>
+
+    </bean>
+
+</beans>
